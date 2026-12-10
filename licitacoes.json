@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DO ABC - UFABC",
+    "cidade": "Santo André",
+    "valor": 10470.13,
+    "objeto": "Contratação de serviços de manutenção preventiva em microscópio óptico trinocular da marca Leica- DM5500B.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "10/12/2026 23:55"
+  },
+  {
+    "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE SAO PAULO",
+    "cidade": "Guarulhos",
+    "valor": 0.0,
+    "objeto": "Contratação de serviços contínuos de manutenção predial, áreas verdes, eletrodomésticos e demais equipamentos, a serem executados com regime de dedicação exclusiva de mão de obra",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "10/12/2026 23:55"
+  },
+  {
+    "orgao": "MINISTERIO PUBLICO DO ESTADO DE SAO PAULO",
+    "cidade": "São Paulo",
+    "valor": 1228617.6,
+    "objeto": " Contratação de empresa especializada na disponibilização da operação, manutenção preventiva e corretiva no Data Center em sala-cofre da Instituição. ",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "10/12/2026 23:55"
+  },
+  {
+    "orgao": "MUNICIPIO DE GUARULHOS",
+    "cidade": "Guarulhos",
+    "valor": 15755.36,
+    "objeto": "Contratação de Empresa Especializada em Serviços Técnicos de Manutenção Preventiva e Corretiva em Grupo Gerador de Energia com Potência de 500 kVA com reposição de peças.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "10/12/2026 23:55"
+  }
+]
