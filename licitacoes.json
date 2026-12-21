@@ -1,10 +1,34 @@
 [
   {
-    "orgao": "INSTITUTO NACIONAL DO SEGURO SOCIAL",
+    "orgao": "COMANDO DO EXERCITO",
     "cidade": "São Paulo",
-    "valor": 1542080.0,
-    "objeto": "Contratação de serviços de engenharia contínuos de manutenção preventiva e corretiva de equipamentos de transporte vertical (elevadores e plataformas elevatórias), com cobertura de risco, contemplando todas as peças e materiais necessários para o funcionamento dos equipamentos, inclusive o resgate de pessoas que venham a ficar presas no interior dos equipamentos quando de sua parada inesperada, a serem executados na Superintendência Regional Sudeste I do Instituto Nacional do Seguro Social - INSS e unidades vinculadas, sem dedicação exclusiva de mão de obra, conforme condições, quantidades e exigências estabelecidas no Edital e seus anexos.",
+    "valor": 244800.0,
+    "objeto": "Contratação de empresa especializada na prestação de serviços continuados \nde manutenção preventiva, preditiva e corretiva, com fornecimento de peças, \ndos 08 (oito) grupos moto-geradores do Hospital Militar de Área de São Paulo, \nsem dedicação exclusiva de mão de obra",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "20/12/2026 21:21"
+    "data_captura": "21/12/2026 01:02"
+  },
+  {
+    "orgao": "COMANDO DA AERONAUTICA",
+    "cidade": "São José dos Campos",
+    "valor": 7688553.66,
+    "objeto": "Contratação de empresas especializadas para execução eventual e sob demanda, de serviços comuns de engenharia, destinados à manutenção e conservação de Próprios Nacionais Residenciais (PNR) e respectivas áreas comuns, sob a responsabilidade da Prefeitura de Aeronáutica de São José dos Campos (PASJ).",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "21/12/2026 01:02"
+  },
+  {
+    "orgao": "UNIVERSIDADE DE SAO PAULO",
+    "cidade": "São Paulo",
+    "valor": 139281.97,
+    "objeto": "Manutenção preventiva e corretiva dos microscópios.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "21/12/2026 01:02"
+  },
+  {
+    "orgao": "SECRETARIA DE INFRAESTRUTURA E MEIO AMBIENTE",
+    "cidade": "São Paulo",
+    "valor": 0.0,
+    "objeto": "Contratação de serviços continuados de locação de computadores desktop, workstations e notebooks, destinados à Sede, unidades descentralizadas e órgãos vinculados da SEMIL, incluindo fornecimento, instalação, configuração, manutenção preventiva e corretiva, suporte técnico, substituição de peças e equipamentos, gestão de ativos e chamados, logística, Central de Atendimento e posto técnico residente, com implantação e entrega em etapas.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "21/12/2026 01:02"
   }
 ]
