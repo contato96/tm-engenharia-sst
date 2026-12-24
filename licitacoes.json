@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "orgao": "MUNICIPIO DE JACAREI",
+    "cidade": "Jacareí",
+    "valor": 230.0,
+    "objeto": "- MANUTENÇÃO EM FORNO DE MICROONDAS 31 LITROS MARCA MÍDEA - BP. 162.342.\r\nREFEITÓRIO CSP / SARH",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "24/12/2026 18:34"
+  },
+  {
+    "orgao": "MUNICIPIO DE SAO JOSE DOS CAMPOS",
+    "cidade": "São José dos Campos",
+    "valor": 436.3,
+    "objeto": "RC 7299 2026 RC 7299 2026 MANUTENCAO DE EXTINTOR COM TROCA DE PECAS",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "24/12/2026 18:34"
+  }
+]
