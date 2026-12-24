@@ -1,18 +1,26 @@
 [
   {
-    "orgao": "MUNICIPIO DE JACAREI",
-    "cidade": "Jacareí",
-    "valor": 230.0,
-    "objeto": "- MANUTENÇÃO EM FORNO DE MICROONDAS 31 LITROS MARCA MÍDEA - BP. 162.342.\r\nREFEITÓRIO CSP / SARH",
+    "orgao": "COMISSAO NACIONAL DE ENERGIA NUCLEAR",
+    "cidade": "São Paulo",
+    "valor": 1423488.99,
+    "objeto": "Contratação de serviços de manutenção preventiva e corretiva e instalação nos diversos sistemas de ar condicionado central e aparelhos de ar condicionado de janela da CNEN/IPEN-SP.\t",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "24/12/2026 18:34"
+    "data_captura": "24/12/2026 23:24"
   },
   {
-    "orgao": "MUNICIPIO DE SAO JOSE DOS CAMPOS",
-    "cidade": "São José dos Campos",
-    "valor": 436.3,
-    "objeto": "RC 7299 2026 RC 7299 2026 MANUTENCAO DE EXTINTOR COM TROCA DE PECAS",
+    "orgao": "MUNICIPIO DE SANTA ISABEL",
+    "cidade": "Santa Isabel",
+    "valor": 4240644.66,
+    "objeto": "Registro de Preços  para  possível aquisição de ar condicionado e prestação de serviços de instalação, manutenção preventiva e corretiva, para atender as necessidades de diversas secretarias.",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "24/12/2026 18:34"
+    "data_captura": "24/12/2026 23:24"
+  },
+  {
+    "orgao": "MUNICIPIO DE JACAREI",
+    "cidade": "Jacareí",
+    "valor": 234000.0,
+    "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA MANUTENÇÃO PREVENTIVA E CORRETIVA DOS SISTEMAS HIDRÁULICO E ELÉTRICO DA CASA DE BOMBAS DA REDE DE ABASTECIMENTO DE ÁGUA, ESPELHO D’ÁGUA, SISTEMA DE INCÊNDIO E DA REDE DE ESGOTO DO COMPLEXO EDUCACIONAL PAULO FREIRE.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "24/12/2026 23:24"
   }
 ]
