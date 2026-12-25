@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "orgao": "UNIVERSIDADE DE TAUBATE",
+    "cidade": "Taubaté",
+    "valor": 6049790.45,
+    "objeto": "Contratacao de Empresa especializada na prestacao de servicos para conversao, implantacao, treinamento, disponibilizacao e manutencao de um sistema informatizado integrado de gestao publica administrativa e financeira de forma a atender as necessidades da Administracao Publica Municipal, por periodo de 60 (sessenta) meses, podendo ser prorrogado conforme legislacao vigente.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "25/12/2026 23:49"
+  },
+  {
+    "orgao": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+    "cidade": "São Paulo",
+    "valor": 6600.0,
+    "objeto": "Contratação de Empresa Especializada Para Execução De Serviços De Manutenção Preventiva E Corretiva, Com Fornecimento De Peças De Reposição (Exceto Acessórios), Em Equipamentos De Fabricação “GE HEALTHCARE DO BRASIL''",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "25/12/2026 23:49"
+  },
+  {
+    "orgao": "MUNICIPIO DE POA",
+    "cidade": "Poá",
+    "valor": 1585590.45,
+    "objeto": "PRESTACAO DE SERVICOS DE GERENCIAMENTO DE MANUTENCAO VEICULAR",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "25/12/2026 23:49"
+  },
+  {
+    "orgao": "FUNDO MUNICIPAL DE SAUDE - FMS",
+    "cidade": "São Paulo",
+    "valor": 0.0,
+    "objeto": "CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) EM PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA, CORRETIVA E CALIBRAÇÃO DE EQUIPAMENTOS DE LABORATÓRIO (ESTUFAS, CENTR?FUGAS, MICROSCÓPIOS, AGITADORES E HOMOGENEIZADOR DE AMOSTRAS)",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "25/12/2026 23:50"
+  }
+]
