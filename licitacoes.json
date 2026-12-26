@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "orgao": "HOSPITAL DO SERVIDOR PUBLICO MUNICIPAL",
+    "cidade": "São Paulo",
+    "valor": 6600.0,
+    "objeto": "Contratação de Empresa Especializada Para Execução De Serviços De Manutenção Preventiva E Corretiva, Com Fornecimento De Peças De Reposição (Exceto Acessórios), Em Equipamentos De Fabricação “GE HEALTHCARE DO BRASIL''",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "26/12/2026 21:40"
+  },
+  {
+    "orgao": "MUNICIPIO DE POA",
+    "cidade": "Poá",
+    "valor": 1585590.45,
+    "objeto": "PRESTACAO DE SERVICOS DE GERENCIAMENTO DE MANUTENCAO VEICULAR",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "26/12/2026 21:40"
+  }
+]
