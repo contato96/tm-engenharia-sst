@@ -1,19 +1,11 @@
 [
   {
-    "orgao": "FUNDO MUNICIPAL DE SAUDE - FMS",
-    "cidade": "São Paulo",
-    "valor": 0.0,
-    "objeto": "Locação de cafeteira industrial elétrica com manutenção preventiva e corretiva e fornecimento integral de peças",
-    "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "01/01/2027 22:37"
-  },
-  {
     "orgao": "UNIVERSIDADE FEDERAL DE SAO PAULO",
     "cidade": "São Paulo",
     "valor": 164127.18,
     "objeto": "Aquisição de  itens de Infraestrutura (equipamentos, mobiliários e material de manutenção) .",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "01/01/2027 22:38"
+    "data_captura": "02/01/2027 03:14"
   },
   {
     "orgao": "MUNICIPIO DE SANTA BRANCA",
@@ -21,7 +13,7 @@
     "valor": 7346618.38,
     "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL NOS PRÉDIOS PÚBLICOS DO MUNICÍPIO DE SANTA BRANCA – SP",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "01/01/2027 22:38"
+    "data_captura": "02/01/2027 03:14"
   },
   {
     "orgao": "MUNICIPIO DE SANTA BRANCA",
@@ -29,7 +21,7 @@
     "valor": 198052.52,
     "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA LOCAÇÃO DE IMPRESSORAS MULTIFUNCIONAIS (MONOCROMÁTICAS E COLORIDAS), INCLUINDO INSTALAÇÃO, FORNECIMENTO DE PEÇAS, INSUMOS, SUPORTE TÉCNICO, MANUTENÇÃO PREVENTIVA E CORRETIVA, VISANDO ATENDER ÀS NECESSIDADES OPERACIONAIS DOS DIVERSOS SETORES DA ADMINISTRAÇÃO MUNICIPAL, POR 12 MESES.",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "01/01/2027 22:38"
+    "data_captura": "02/01/2027 03:14"
   },
   {
     "orgao": "SECRETARIA MUNICIPAL DE SEGURANCA URBANA - SMSU",
@@ -37,6 +29,22 @@
     "valor": 0.0,
     "objeto": "Aquisição de 04 (quatro) viaturas operacionais, tipo Pick-up Cabine Dupla 4x4 AT, novas (zero quilômetro), destinadas a atender às necessidades operacionais do Corpo de Bombeiros da Polícia Militar do Estado de São Paulo",
     "link": "https://pncp.gov.br/app/editais",
-    "data_captura": "01/01/2027 22:38"
+    "data_captura": "02/01/2027 03:14"
+  },
+  {
+    "orgao": "MUNICIPIO DE SANTA BRANCA",
+    "cidade": "Santa Branca",
+    "valor": 0.0,
+    "objeto": "REGISTRO DE PREÇO PARA CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE SERVIÇOS DE MANUTENÇÃO PREDIAL NOS PRÉDIOS PÚBLICOS DO MUNICÍPIO DE SANTA BRANCA – SP. ",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "02/01/2027 03:14"
+  },
+  {
+    "orgao": "CAMARA MUNICIPAL DE SANTOS",
+    "cidade": "Santos",
+    "valor": 49067.23,
+    "objeto": "Contratação de empresa para prestação de serviços técnicos de manutenção preventiva e corretiva, bem como assistência técnica dos elevadores instalados na Câmara Municipal e nas novas instalações localizadas na E.M.S.G Acácio de Paula Leite Sampaio, conforme especificações técnicas constantes do Termo de Referência Anexo I do Edital.",
+    "link": "https://pncp.gov.br/app/editais",
+    "data_captura": "02/01/2027 03:14"
   }
 ]
